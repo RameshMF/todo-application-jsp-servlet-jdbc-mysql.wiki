@@ -421,7 +421,7 @@ public class TodoController extends HttpServlet {
     }
 }
 ```
-## View Layer - todo-form.jsp and todo-list.jsp
+# View Layer - todo-form.jsp and todo-list.jsp
 ## todo-form.jsp
 Let' create a "todo-form.jsp" page to add and edit a todo. Let's create todo-form.jsp file and add following code to it.
 ```jsp
