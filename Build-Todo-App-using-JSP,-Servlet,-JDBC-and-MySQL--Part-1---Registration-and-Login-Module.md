@@ -108,7 +108,7 @@ public class JDBCUtils {
 ```
 Note that we need to provide your MySQL database creditials in above file.
 
-## DAO Layer - UserDao.java
+## 3. DAO Layer - UserDao.java
 Let's create a UserDao class which contains JDBC code to store User registered data into the users table. Add the following code to an UserDao class:
 ```java
 package net.javaguides.todoapp.dao;
@@ -148,7 +148,7 @@ public class UserDao {
     }
 }
 ```
-## Controller Layer - UserController.java
+## 4. Controller Layer - UserController.java
 Let's create an UserController class to process HTTP request parameters and redirect to the appropriate JSP page after request data stored in the database:
 ```java
 package net.javaguides.todoapp.web;
@@ -216,7 +216,7 @@ public class UserController extends HttpServlet {
     }
 }
 ```
-## View Layer - register.jsp
+## 5. View Layer - register.jsp
 Let's design user registration HTML form with the following fields:
 * firstName
 * lastName
@@ -277,7 +277,7 @@ Let's design user registration HTML form with the following fields:
 ```
 
 # # Login Module
-## Create a JavaBean - LoginBean.java
+## 1. Create a JavaBean - LoginBean.java
 Let's create a LoginBean class which we will use in JSP action tags.
 ```java
 package net.javaguides.todoapp.model;
@@ -306,7 +306,7 @@ public class LoginBean implements Serializable {
     }
 }
 ```
-## DAO Layer = LoginDao.java
+## 2. DAO Layer = LoginDao.java
 Let's create a LoginDao class which contains JDBC code validate login username and password with users table. Add the following code to a LoginDao class:
 ```java
 package net.javaguides.todoapp.dao;
@@ -345,7 +345,7 @@ public class LoginDao {
     }
 }
 ```
-## Controller Layer - LoginController.java
+## 3. Controller Layer - LoginController.java
 Let's create LoginController to process HTTP request parameters and redirect to the appropriate JSP page based on the login login status. If login successfully validated with the database then redirect to "todo/todo-list.jsp" page otherwise redirect to login.jsp page.
 
 ```java
@@ -410,7 +410,7 @@ public class LoginController extends HttpServlet {
     }
 }
 ```
-## View Layer - login.jsp
+## 4. View Layer - login.jsp
 Let's design login HTML form with following fields:
 * username
 * password
