@@ -1,20 +1,18 @@
 In this tutorial, you will learn how to build a Todo web application using JSP, Servlet, JDBC and MySQL database.
 
-# Build Todo App using JSP, Servlet, JDBC, and MySQL - Part 4 Series
+# Build Todo App using JSP, Servlet, JDBC, and MySQL - Part 3 Series
 
-To keep it simple, I divide this tutorial into 4 parts and here are the topics that I am going to cover in each Part.
+To keep it simple, I divide this tutorial into 3 parts and here are the topics that I am going to cover in each Part.
 1. Build a Todo App using JSP, Servlet, JDBC, and MySQL - Part 1
-- Develop User registration module implementation
+- Develop User registration and login module implementation
 2. Build a Todo App using JSP, Servlet, JDBC, and MySQL - Part 2
-- Develop a Login module implementation
-3. Build a Todo App using JSP, Servlet, JDBC, and MySQL - Part 3
 - Develop a Todo App
 1. Add Todo
 2. Update Todo
 3. Get Todo
 4. Get all Todos
 5. Delete Todo
-4. Build a Todo App using JSP, Servlet, JDBC, and MySQL - Part 4
+4. Build a Todo App using JSP, Servlet, JDBC, and MySQL - Part 3
 - Deployment and Demo
 
 # Features Implementation
