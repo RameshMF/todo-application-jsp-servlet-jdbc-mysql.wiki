@@ -217,6 +217,47 @@ public class UserController extends HttpServlet {
 }
 ```
 ## 5. View Layer - register.jsp
+
+## header.jsp
+Let's create header,jsp file and keep all the common header code in it. Include this file in respect jsp pages.
+```jsp
+<header>
+	<nav class="navbar navbar-expand-md navbar-dark"
+		style="background-color: tomato">
+		<div>
+			<a href="https://www.javaguides.net" class="navbar-brand"> Todo App</a>
+		</div>
+
+		<ul class="navbar-nav navbar-collapse justify-content-end">
+			<li><a href="<%= request.getContextPath() %>/login" class="nav-link">Login</a></li>
+			<li><a href="<%= request.getContextPath() %>/register" class="nav-link">Signup</a></li>
+		</ul>
+	</nav>
+</header>
+```
+## footer.jsp
+Let's create a common footer,jsp file for all jsp pages. Include this file in respect jsp pages.
+```jsp
+<style>
+.footer {
+    position: fixed;
+    bottom: 0;
+    width:100%;
+    height: 40px;
+    background-color: tomato;
+}
+
+</style>
+
+<footer class="footer font-small black">
+    <!-- Copyright -->
+  <div class="footer-copyright text-center py-3" style="color: white">© 2019 Copyright:
+        <a href="https://www.javaguides.net/" > <strong> Java Guides </strong></a>
+      </div>
+</footer>
+<!-- Footer -->
+
+```
 Let's design user registration HTML form with the following fields:
 * firstName
 * lastName
